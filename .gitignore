@@ -1,0 +1,13 @@
+# Code and methodology only: no data, no personal data, no credentials.
+data/
+private/
+.env
+*.csv
+*.tif
+*.zip
+*.parquet
+.ipynb_checkpoints/
+
+# Python caches
+__pycache__/
+*.pyc
