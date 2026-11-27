@@ -7,6 +7,9 @@ Notebooks and scripts for open-source research: environmental crime, maritime ac
 | Notebook | What it does |
 |---|---|
 | `00_env_check.ipynb` | Checks the Python environment (geospatial stack) and access to Google Earth Engine |
+| `03_ndvi_kumtor.ipynb` | Summer NDVI around the Kumtor gold mine (Kyrgyzstan), 2018–2026: Sentinel-2 L2A/L1C and Landsat 8/9, cloud and snow masking, near-mine vs control ring, change maps, change by distance, timelapse |
+
+Notebooks write figures and cached tables to `outputs/` next to them; that folder is not tracked.
 
 ## Environment
 

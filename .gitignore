@@ -7,6 +7,7 @@ private/
 *.zip
 *.parquet
 .ipynb_checkpoints/
+outputs/
 
 # Python caches
 __pycache__/
