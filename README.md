@@ -12,6 +12,8 @@ Notebooks and scripts for open-source research: environmental crime, maritime ac
 
 Notebooks write figures and cached tables to `outputs/` next to them; that folder is not tracked.
 
+**Reading versions.** GitHub shows notebooks as static pages and drops interactive maps. The same notebooks without the code, with working maps, are at [gubanov-research.github.io/osint-notebooks](https://gubanov-research.github.io/osint-notebooks/). They are built from the saved notebooks with nbconvert into `docs/`.
+
 ## Environment
 
 Conda environment from [conda-forge](https://conda-forge.org/):
