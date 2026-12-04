@@ -2,6 +2,8 @@
 
 Notebooks and scripts for open-source research: environmental crime, maritime activity and supply chains. The repository holds code and methodology only — no datasets, no personal data and no credentials.
 
+**Reading versions.** GitHub shows notebooks as static pages and drops interactive maps. The same notebooks without the code, with working maps, are at [gubanov-research.github.io/osint-notebooks](https://gubanov-research.github.io/osint-notebooks/). They are built from the saved notebooks with nbconvert into `docs/`.
+
 ## Contents
 
 | Notebook | What it does |
@@ -11,8 +13,6 @@ Notebooks and scripts for open-source research: environmental crime, maritime ac
 | `04_gfw_events.ipynb` | One year of a vessel's activity from the Global Fishing Watch API: all GFW identities linked to an IMO number, fishing, encounter, loitering, port-visit and AIS-gap events, event table, timeline, static and interactive maps, cross-check with GFW vessel insights. Run for a squid jigger on the Combined IUU Vessel List (IMO 8524973), December 2025 – November 2026 |
 
 Notebooks write figures and cached tables to `outputs/` next to them; that folder is not tracked.
-
-**Reading versions.** GitHub shows notebooks as static pages and drops interactive maps. The same notebooks without the code, with working maps, are at [gubanov-research.github.io/osint-notebooks](https://gubanov-research.github.io/osint-notebooks/). They are built from the saved notebooks with nbconvert into `docs/`.
 
 ## Environment
 
